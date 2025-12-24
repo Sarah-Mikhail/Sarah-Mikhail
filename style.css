@@ -1,0 +1,253 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: #fff4da;
+    color: #111;
+    text-align: center;
+}
+
+.navbar {
+    position: fixed;
+    top: 20px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 20;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 220px;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #1400c8;
+}
+
+.hero {
+    padding-top: 120px;
+}
+
+.hero-inner {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+.art {
+    height: 430px;
+    background-image: url(art1.png);
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 7vw;
+}
+
+.hero-title {
+    font-weight: 900;
+    font-size: clamp(160px, 26vw, 260px);
+    color: #1400c8;
+    line-height: 0.8;
+    position: relative;
+    z-index: 3;
+}
+
+.hero-by {
+    position: absolute;
+    top: -40px;
+    right: 4vw;
+    font-family: "Pacifico", cursive;
+    font-size: clamp(220px, 30vw, 320px);
+    color: #ff3a32;
+    line-height: 0.8;
+    z-index: 2;
+}
+
+.hero-sarah {
+    position: absolute;
+    bottom: -70px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Pacifico", cursive;
+    font-size: clamp(130px, 20vw, 250px);
+    color: #ffd324;
+    line-height: 0.8;
+    z-index: 4;
+}
+
+.section {
+    padding: 70px 20px;
+}
+
+.section-title {
+    font-weight: 900;
+    color: #ff3a32;
+    font-size: clamp(40px, 6vw, 70px);
+    margin-bottom: 30px;
+}
+
+.section-alt {
+    background-color: #ffe7c2;
+}
+
+.main {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-wrapper {
+    max-width: 900px;
+    margin: 25px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.about-text {
+    max-width: 420px;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.about-photo img {
+    width: 260px;
+    height: auto;
+    border-radius: 20px;
+}
+
+.fm-list {
+    max-width: 850px;
+    margin: 25px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+}
+
+.fm-item h3 {
+    font-size: 20px;
+    margin-bottom: 4px;
+}
+
+.fm-item a {
+    text-decoration: none;
+    color: #1400c8;
+    font-weight: 600;
+    word-break: break-all;
+}
+
+.fm-item a:hover {
+    opacity: 0.8;
+}
+
+.pdf-link {
+    margin: 20px 0 30px;
+}
+
+.pdf-link a {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #1400c8;
+    color: white;
+    font-weight: 700;
+    border-radius: 14px;
+    text-decoration: none;
+}
+
+.gallery {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 260px;
+    gap: 14px;
+}
+
+.collage-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.collage-wide {
+    grid-column: span 2;
+}
+
+.collage-tall {
+    grid-row: span 2;
+}
+
+.contact-section {
+    background-color: #fffdf6;
+}
+
+.contact-form {
+    max-width: 560px;
+    margin: 20px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px 12px;
+    border-radius: 14px;
+    border: 1px solid #ffcfb2;
+    background: #fffaf4;
+    font-family: inherit;
+}
+
+.contact-form button {
+    padding: 12px 18px;
+    border-radius: 999px;
+    background-color: #ff3a32;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+@media (max-width: 900px) {
+    .navbar ul {
+        gap: 60px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about-wrapper {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar ul {
+        gap: 26px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
